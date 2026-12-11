@@ -30,16 +30,11 @@ BuildRequires: cmake(Qt6Gui)
 BuildRequires: cmake(Qt6Test)
 BuildRequires: cmake(Qt6Network)
 BuildRequires: cmake(Qt6Widgets)
-BuildRequires: cmake(Qt6Qml)
-BuildRequires: cmake(KPim6PimCommon)
-BuildRequires: cmake(KF6CalendarCore)
-BuildRequires: cmake(KPim6Akonadi)
-BuildRequires: cmake(KF6TextWidgets)
-BuildRequires: cmake(KF6KIO)
+BuildRequires: cmake(KF6CoreAddons)
 BuildRequires: cmake(KF6I18n)
 BuildRequires: cmake(KF6Config)
+BuildRequires: cmake(KF6ConfigWidgets)
 BuildRequires: cmake(KF6WidgetsAddons)
-BuildRequires: boost-devel
 # For QCH format docs
 BuildRequires: doxygen
 BuildRequires: qt6-qttools-assistant
